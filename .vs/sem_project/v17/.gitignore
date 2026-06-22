@@ -1,0 +1,7 @@
+.vs/
+Debug/
+*.exe
+*.obj
+*.pdb
+*.log
+*.ilk
