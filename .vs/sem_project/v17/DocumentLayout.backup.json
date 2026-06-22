@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\coal\\sem_project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE586D2-F884-48D0-A6E6-165EB78BB1F2}|sem_project\\sem_project.vcxproj|D:\\coal\\sem_project\\sem_project\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BEE586D2-F884-48D0-A6E6-165EB78BB1F2}|sem_project\\sem_project.vcxproj|solutionrelative:sem_project\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.asm",
+              "DocumentMoniker": "D:\\coal\\sem_project\\sem_project\\main.asm",
+              "RelativeDocumentMoniker": "sem_project\\main.asm",
+              "ToolTip": "D:\\coal\\sem_project\\sem_project\\main.asm",
+              "RelativeToolTip": "sem_project\\main.asm",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAswFQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-14T09:58:22.737Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
